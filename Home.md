@@ -1,1 +1,0 @@
-[Documentación detallada por materia](https://estliveupsedu.sharepoint.com/sites/Documentacion-ProyectoIntegradorG7/Documentos%20compartidos/Forms/AllItems.aspx)
