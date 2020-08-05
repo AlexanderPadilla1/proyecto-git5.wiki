@@ -1,2 +1,1 @@
 Documentación del proyecto integrador de quinto nivel de la carrera de Ingeniería en Ciencias de la computación de la Universidad Politécnica Salesiana¡!
-![](https://www.google.com/url?sa=i&url=https%3A%2F%2Fwww.profesionalreview.com%2F2019%2F11%2F09%2Fmejores-software-programacion%2F&psig=AOvVaw3kcx9b7hoWCgDbA8p2CIi9&ust=1596687028106000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCKCmueyYg-sCFQAAAAAdAAAAABAD)
