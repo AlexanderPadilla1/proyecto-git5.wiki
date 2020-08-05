@@ -1,1 +1,1 @@
-Documentación del proyecto integrador de quinto nivel de la carrera de Ingeniería en Ciencias de la computación de la Universidad Politécnica Salesiana¡!
+[Documentación detallada por materia](https://estliveupsedu.sharepoint.com/sites/Documentacion-ProyectoIntegradorG7/Documentos%20compartidos/Forms/AllItems.aspx)
